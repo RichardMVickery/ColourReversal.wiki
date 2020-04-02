@@ -3,7 +3,7 @@
 Welcome to the ColourReversal wiki!
 
 ***
-`<br>
+<br>
 This page lets you demonstrate the "colour after-effect" on
 yourself.&nbsp; More than just being an interesting experiment, the
 colour after-effect enables you to deduce the that you have 3 cone
@@ -27,4 +27,4 @@ page after you have recorded the colours you saw.<br>
 <a href="colour_squares_1.html">Go to the first set of squares!</a><br>
 <br>
 <br>
-<br>`
+<br>
